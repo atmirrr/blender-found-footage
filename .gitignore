@@ -1,0 +1,14 @@
+# made by build.py, or by rendering
+*.blend
+*.blend1
+!car/Peykan.blend
+!scene/person.blend
+frames/
+/*.mp4
+# downloaded
+scene/human/
+sound/effects/mixkit/
+# has your song in it
+sound/film4-song.m4a
+__pycache__/
+.DS_Store
